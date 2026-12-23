@@ -3,3 +3,11 @@ __pycache__/
 *.bin
 *.feal
 copy.md
+
+.venv/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+.venv-*/

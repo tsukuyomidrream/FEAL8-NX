@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "feal8-nx"
+version = "0.1.0"
+description = "Учебная реализация FEAL-N и FEAL-NX"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+feal = "feal.cli:main"
